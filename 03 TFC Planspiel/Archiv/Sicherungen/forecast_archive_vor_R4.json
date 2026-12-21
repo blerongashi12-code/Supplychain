@@ -1,0 +1,122 @@
+{
+ "2": {
+  "quelle": "TFC_Purchasing_Runde2.xlsx",
+  "stand": "30.10.2026 19:02",
+  "roi": 0.06225721495646079,
+  "pl": {
+   "Umsatz (Contracted sales revenue)": 2452268.0833,
+   "Bonus / Penalties": 66661.5126,
+   "Realized revenue": 2518929.5959,
+   "Einkauf (Purchase value inkl. Transport)": 831787.0391416989,
+   "Produktionskosten": 438031.4318,
+   "Gross margin": 1249111.1249583014,
+   "Overhead (Energie, Wasser, Sonstiges)": 314240.7017,
+   "Zinsen Komponentenbestand": 7815.901994885788,
+   "Zinsen Fertigwarenbestand": 10724.5119,
+   "Palettenplätze RM": 90000,
+   "Overflow RM": 4331.0801,
+   "Tank Yard": 0,
+   "Palettenplätze FG": 130000,
+   "Overflow FG": 470.7677,
+   "Verschrottung / Obsoletes": 13057.2494,
+   "Handling (Wareneingang/-ausgang)": 123761.6548,
+   "Administration": 110282.66069352608,
+   "Distribution": 192114.4119,
+   "Projektkosten": 0,
+   "Zinsen (Zahlungsziele)": 17112.436614136393,
+   "Indirekte Kosten": 1013911.3768025481,
+   "Operating profit": 235199.74815575336,
+   "Investment: Fixed": 2500000,
+   "Investment: Stock": 247205.52009847714,
+   "Investment: Machines": 802500,
+   "Investment: Payment terms": 228165.82092181855,
+   "Investment": 3777871.341020296
+  },
+  "drv": {
+   "Pack 1 liter": {
+    "sup": "Mono Packaging Materials",
+    "tu": "Pallet",
+    "lot_wk": 4.1,
+    "lot_tu": 30,
+    "deliv": 6.206834226466049,
+    "ss_wk": 1.5,
+    "avg_tu": 25.742597699652777,
+    "peak_tu": 40.74259769965278,
+    "agreed": 0.95,
+    "eff": 0.9256,
+    "rej": 0.0375,
+    "transport": 4096.510589467593
+   },
+   "PET": {
+    "sup": "Philyp Jones Plastics",
+    "tu": "Pallet",
+    "lot_wk": 1.9,
+    "lot_tu": 343,
+    "deliv": 13.666710664075152,
+    "ss_wk": 1.5,
+    "avg_tu": 441.9431783333333,
+    "peak_tu": 613.4431783333333,
+    "agreed": 0.96,
+    "eff": 0.94,
+    "rej": 0.03312,
+    "transport": 91703.62855594428
+   },
+   "Orange": {
+    "sup": "Miami Oranges",
+    "tu": "IBC",
+    "lot_wk": 2.6,
+    "lot_tu": 87,
+    "deliv": 9.94894775632184,
+    "ss_wk": 2,
+    "avg_tu": 110.08141959999999,
+    "peak_tu": 153.5814196,
+    "agreed": 0.99,
+    "eff": 0.9766,
+    "rej": 0.0083,
+    "transport": 39452.552327694255
+   },
+   "Mango": {
+    "sup": "NO8DO Mango",
+    "tu": "IBC",
+    "lot_wk": 4.7,
+    "lot_tu": 14,
+    "deliv": 5.504367328571429,
+    "ss_wk": 2,
+    "avg_tu": 12.9277802,
+    "peak_tu": 19.9277802,
+    "agreed": 0.86,
+    "eff": 0.8396,
+    "rej": 0.0045,
+    "transport": 3148.4981119428576
+   },
+   "Vitamin C": {
+    "sup": "SYI",
+    "tu": "IBC",
+    "lot_wk": 22.2,
+    "lot_tu": 4,
+    "deliv": 1.16668825,
+    "ss_wk": 2,
+    "avg_tu": 2.358981,
+    "peak_tu": 4.358981,
+    "agreed": 0.98,
+    "eff": 0.94845,
+    "rej": 0,
+    "transport": 231.0042735
+   }
+  },
+  "ops": {
+   "rm": 900,
+   "fg": 1300,
+   "proj": 0
+  },
+  "ci": {
+   "Pack 1 liter": 1.0008,
+   "PET": 1.0298,
+   "Orange": 1.0191,
+   "Mango": 1.0151,
+   "Vitamin C": 1.0558
+  },
+  "rm_avg": 593.053956832986,
+  "rm_peak": 832.053956832986
+ }
+}

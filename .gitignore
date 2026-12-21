@@ -1,0 +1,10 @@
+# Private Finanzunterlagen (Kreditvergleich) - bewusst nicht hochladen
+/99 Sonstiges/immo/
+
+# Temporaere Dateien
+~$*
+*.tmp
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
